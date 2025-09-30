@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workshop: Education, Information Sharing & Community in Open-Source Hardware</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 2em;
+      background: #f8f8f8;
+      color: #222;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 2px 8px #ccc;
+      border-radius: 8px;
+      padding: 2em;
+    }
+    h1 {
+      color: #0072c6;
+      margin-top: 0;
+    }
+    h2 {
+      color: #333;
+      margin-top: 2em;
+    }
+    p {
+      line-height: 1.6;
+    }
+    .section {
+      margin-bottom: 2em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Workshop on Education, Information Sharing and Community in Open-Source Hardware</h1>
+  <div class="section">
+    <p>
+      Participants are invited to attend this workshop on Education, Information Sharing and Community In Open-Source Hardware. The goal of this collaborative workshop is to explore and assess existing problems and solutions in this space, and the methods and efficacy of information sharing and education tools in the hardware domain; we will ask ourselves if the community doing enough to ensure that information is accessible, understandable, effective and (most importantly) utilising the best channels to reach the widest audience? Activities will include mapping and analysis of codified knowledge and collaborative design of potential frameworks to utilise mapped information, as well as wider reflection on behalf of the hardware community.
+    </p>
+  </div>
+  <div class="section">
+    <p>
+      We are looking for between 15 and 20 participants with a range of experiences in the hardware space including but not limited to academics, industry professionals and educators. These participants should have experience in designing, deploying or evaluating hardware, and should have an interest in open-source and accessible design. The goal of the workshop is to foster collaboration and community across all disciplines of hardware and design, so participants should be open to sharing professional experiences.
+    </p>
+  </div>
+  <div class="section">
+    <p>
+      Participants are invited to submit a one-page (ACM single column format) paper that details their experiences in the discipline and their interest in the topic. This can be biographical work or a positional paper explaining a design or piece of hardware that they have previously produced. These papers will then be hosted on the workshop website for the public to access.
+    </p>
+  </div>
+</body>
+</html>
